@@ -1,0 +1,8 @@
+G RR
+A
+X L
+F LLR
+F LLL
+X R
+X RL
+X LL
